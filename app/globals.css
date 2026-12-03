@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --night: #0b0908;
+  --coal: #151109;
+  --cream: #f3ead9;
+  --sand: #b0a28d;
+  --amber: #e29a4d;
+  --pool: #7ec3cd;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--night);
+  color: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--amber);
+  color: var(--night);
+}
+
+/* İnce film greni — tüm sayfanın üzerinde sabit doku */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+/* svh destekli hero yükseklikleri (eski tarayıcılar için vh fallback) */
+.h-hero {
+  height: 100vh;
+  height: 100svh;
+}
+.h-hero-track {
+  height: 170vh;
+  height: 170svh;
+}
+
+/* Google Maps embed'ini gece temasına uydur */
+.map-dark {
+  filter: invert(0.9) hue-rotate(180deg) saturate(0.45) contrast(0.9)
+    brightness(0.95);
+}
+
+/* Klavye odağı */
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* İnce koyu kaydırma çubuğu */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--night);
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2218;
+  border-radius: 8px;
+  border: 2px solid var(--night);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3d2f1f;
+}
