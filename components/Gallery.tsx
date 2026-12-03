@@ -58,9 +58,9 @@ export default function Gallery() {
             eyebrow="Galeri"
             title={
               <>
-                Gece burada{" "}
+                Gündüzü de,{" "}
                 <em className="font-light italic text-amber-bright">
-                  başka türlü
+                  gecesi de
                 </em>{" "}
                 güzel.
               </>
@@ -68,7 +68,7 @@ export default function Gallery() {
           />
           <Reveal delay={0.2}>
             <p className="max-w-[220px] border-l border-amber/40 pl-4 text-sm leading-relaxed text-sand">
-              Çatı şeridinin ışığı, havuzun turkuazı ve ahşabın sıcaklığı —
+              Havuzun berraklığı, ahşabın sıcaklığı ve yeşilin huzuru —
               hepsi tek karede.
             </p>
           </Reveal>
