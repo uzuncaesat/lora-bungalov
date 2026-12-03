@@ -17,7 +17,7 @@ const manrope = Manrope({
 });
 
 /* Canlı alan adı bağlandığında burayı güncelleyin */
-const SITE_URL = "https://lora-bungalov-sapanca.vercel.app";
+const SITE_URL = "https://lora-bungalov.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
